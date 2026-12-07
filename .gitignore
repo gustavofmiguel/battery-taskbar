@@ -1,0 +1,12 @@
+# Saídas do build (o .exe vai nas Releases do GitHub, não no repositório)
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+

@@ -1,0 +1,7 @@
+# Avisa (com pull request) quando sair correção para as dependências do app.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
